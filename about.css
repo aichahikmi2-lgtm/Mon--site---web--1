@@ -1,0 +1,390 @@
+.cont{
+    display: flex;
+    flex-direction: column;
+    text-align: start;
+    align-items: flex-start;
+     background-image: url(about\ nike.jpeg);
+    background-position: center;
+    background-size: cover;
+    height: 90vh;
+    color: white;
+
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box
+       }
+
+body{
+    background: black
+}
+header{
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(0, 0, 0);
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    padding: 5px;
+}
+header img{
+    width: 4%;
+    height: 3%;
+}
+.menu{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+.menu a{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+h1{
+    display: flex;
+    font-size: 120px;
+    padding-left: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    color: red;
+}
+.lien{
+    text-decoration: none;
+    background-color:black;
+    padding-left: 20px;
+    color: white;
+    padding: 10px;
+    border-radius: 15px;
+    box-shadow: 5px 5px 5px grey;
+          }
+.container p{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(138, 134, 134);
+    padding-left: 20px;
+}
+.features {
+    display: flex;
+    justify-content: space-between;
+    gap: 35px;
+    padding: 95px 65px 45px;
+}
+
+.feature {
+    flex: 1;
+    border-left: 7px solid red;
+    padding-left: 15px;
+}
+
+.feature h3 {
+    font-size: 19px;
+    margin-bottom: 8px;
+    color: white;
+}
+
+.feature p {
+
+    font-size: 10px;
+    line-height: 1.5;
+    color: #ddd;
+}
+
+
+footer{
+    text-align: center;
+    background-color: black;
+    padding: 10px;
+    color: white;
+}
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    padding: 0 75px;
+}
+
+.brand-image {
+    flex: 1;
+    height: 385px;
+    background-color: #131313;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.brand-image h2 {
+    font-size: 50px;
+    font-style: italic;
+    color: rgb(253, 2, 2);
+    
+}
+
+.brand-text {
+    flex: 1;
+}
+
+.brand-text h1 {
+    font-size: 38px;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.brand-text p {
+    font-size: 17px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    color: #ddd;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #ff4545;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #e52d2d;
+}
+@keyframes anim{
+    from{
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(-50px);
+    }
+}
+.container h1{
+    animation: anim 1s ease forwards;
+}
+.container p{
+    animation: anim 1s ease 0.5 forwards;
+}
+
+@keyframes anim {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.cont h1 {
+    animation: anim 1s ease forwards;
+}
+
+.cont p {
+    animation: anim 1s ease 0.3s both;
+}
+
+.features {
+    animation: anim 1s ease 0.5s both;
+}
+
+.brand-image {
+    animation: anim 1s ease forwards;
+}
+
+.brand-text {
+    animation: anim 1s ease 0.3s both;
+}
+
+.lien, .btn {
+    transition: 0.3s;
+}
+
+.lien:hover, .btn:hover {
+    transform: scale(1.1);
+}
+
+
+.lien{
+    animation: zoom 1s ease-in-out infinite alternate;
+}
+@media screen and (max-width: 992px) {
+
+    h1 {
+        font-size: 80px;
+    }
+
+    .cont {
+        height: 70vh;
+    }
+
+    .features {
+        gap: 20px;
+        padding: 60px 30px 30px;
+    }
+
+    .brand {
+        gap: 25px;
+        padding: 0 35px;
+    }
+
+    .brand-image {
+        height: 300px;
+    }
+
+    .brand-image h2 {
+        font-size: 38px;
+    }
+
+    .brand-text h1 {
+        font-size: 30px;
+    }
+
+    .brand-text p {
+        font-size: 15px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    header img {
+        width: 50px;
+        height: auto;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .cont {
+        height: 60vh;
+        background-position: center;
+    }
+
+    .cont h1 {
+        font-size: 55px;
+        padding-left: 15px;
+    }
+
+    .cont p {
+        padding-left: 15px;
+        font-size: 14px;
+    }
+
+    .features {
+        flex-direction: column;
+        padding: 40px 25px;
+        gap: 25px;
+    }
+
+    .feature p {
+        font-size: 13px;
+    }
+
+    .brand {
+        flex-direction: column;
+        padding: 20px;
+        gap: 25px;
+    }
+
+    .brand-image {
+        width: 100%;
+        height: 250px;
+    }
+
+    .brand-image h2 {
+        font-size: 35px;
+    }
+
+    .brand-text {
+        width: 100%;
+    }
+
+    .brand-text h1 {
+        font-size: 30px;
+        padding-left: 0;
+    }
+
+    .brand-text p {
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    .menu {
+        gap: 8px;
+        font-size: 12px;
+    }
+
+    .cont {
+        height: 50vh;
+    }
+
+    .cont h1 {
+        font-size: 38px;
+    }
+
+    .cont p {
+        font-size: 12px;
+    }
+
+    .features {
+        padding: 30px 15px;
+    }
+
+    .feature h3 {
+        font-size: 16px;
+    }
+
+    .feature p {
+        font-size: 12px;
+    }
+
+    .brand {
+        padding: 15px;
+    }
+
+    .brand-image {
+        height: 200px;
+    }
+
+    .brand-image h2 {
+        font-size: 28px;
+    }
+
+    .brand-text h1 {
+        font-size: 25px;
+    }
+
+    .brand-text p {
+        font-size: 13px;
+    }
+
+    .btn, .lien {
+        font-size: 13px;
+        padding: 9px 15px;
+    }
+
+    footer {
+        font-size: 12px;
+    }
+}
+
+

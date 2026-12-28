@@ -1,0 +1,237 @@
+header{
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(0, 0, 0);
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    padding: 10px;
+      }
+     .menu{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+.menu a{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+menu, .panier, .pied {
+  max-width: 1200px;
+  margin: auto;
+  padding: 16px;
+}
+.menu a {
+  color: white;
+  text-decoration: none;
+  margin-left: 14px;
+}
+header img{
+    width: 5%;
+    height: 5%;
+}
+
+
+
+body {
+  margin: 0;
+  background: black;
+  color: white;
+  font-family: Arial, sans-serif;
+  counter-reset: total articles;
+}
+
+
+
+
+.rouge { color: red; }
+h1 { font-style: italic;
+     text-transform: uppercase; }
+
+.produit {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  background: #1a1a1a;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+.photo {
+     width: 90px;
+     }
+.info {
+     flex: 1;
+     }
+.quantite label {
+     margin-right: 8px;
+     }
+input {
+     accent-color: red; 
+    }
+
+.resume {
+  border-top: 2px solid red;
+  text-align: right;
+}
+.grand {
+     font-size: 26px; 
+     font-weight: bold;
+     }
+
+.bouton {
+  background: black;
+  color: white;
+  border: 1px solid white;
+  border-radius: 20px;
+  padding: 10px 18px;
+}
+.plein {
+     background: red; 
+     border-color: red;
+     }
+.pied {
+     color: gray; 
+     text-align: center; 
+    }
+.q1.prix120:checked { counter-increment: total 120 articles 1; }
+.q2.prix120:checked { counter-increment: total 240 articles 2; }
+.q3.prix120:checked { counter-increment: total 360 articles 3; }
+.q1.prix110:checked { counter-increment: total 110 articles 1; }
+.q2.prix110:checked { counter-increment: total 220 articles 2; }
+.q3.prix110:checked { counter-increment: total 330 articles 3; }
+.q1.prix100:checked { counter-increment: total 100 articles 1; }
+.q2.prix100:checked { counter-increment: total 200 articles 2; }
+.q3.prix100:checked { counter-increment: total 300 articles 3; }
+
+.total::after { content: counter(total) "$"; }
+.nombre::after { content: counter(articles); }
+@keyframes anim {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.produit {
+    animation: anim 0.8s ease both;
+}
+
+.resume {
+    animation: anim 1s ease 0.3s both;
+}
+
+.bouton {
+    transition: 0.3s;
+}
+
+.bouton:hover {
+    transform: scale(1.05);
+    background-color: red;
+}
+@media screen and (max-width: 992px) {
+
+    .menu, .panier, .pied {
+        max-width: 95%;
+    }
+
+    .produit {
+        gap: 10px;
+    }
+
+    .photo {
+        width: 80px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    header img {
+        width: 60px;
+        height: auto;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .produit {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px;
+    }
+
+    .photo {
+        width: 100%;
+        max-width: 180px;
+    }
+
+    .info {
+        width: 100%;
+    }
+
+    .quantite {
+        width: 100%;
+    }
+
+    .resume {
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .menu {
+        gap: 8px;
+        font-size: 12px;
+    }
+
+    .produit {
+        padding: 12px;
+    }
+
+    .photo {
+        max-width: 140px;
+    }
+
+    .grand {
+        font-size: 21px;
+    }
+
+    .bouton {
+        padding: 8px 13px;
+        font-size: 12px;
+    }
+
+    .pied {
+        font-size: 12px;
+    }
+}

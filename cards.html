@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="cards.css">
+</head>
+<body>
+     <header>
+        <img src="nikebb.jpeg" alt="image">
+        <ul class="menu">
+            <li><a href="Nike.html">Home</a></li>
+            <li><a href="shop.html">shop</a></li>
+            <li><a href="About.html">about</a></li>
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+     </header>
+
+  <form class="panier">
+    <h1>Mon <span class="rouge">Panier</span></h1>
+
+    <div class="produit">
+      <img class="photo" src="ss.jpeg" alt="Air Max 270">
+      <div class="info">
+        <h3>Air Max 270</h3>
+        <p class="prix">120$</p>
+      </div>
+      <div class="quantite">
+        <label><input type="radio" name="p0" class="q0 prix120" checked> 0</label>
+        <label><input type="radio" name="p0" class="q1 prix120"> 1</label>
+        <label><input type="radio" name="p0" class="q2 prix120"> 2</label>
+        <label><input type="radio" name="p0" class="q3 prix120"> 3</label>
+      </div>
+    </div>
+
+    <div class="produit">
+      <img class="photo" src="ää.jpeg" alt="Dunk Low">
+      <div class="info">
+        <h3>Dunk Low</h3>
+        <p class="prix">110$</p>
+      </div>
+      <div class="quantite">
+        <label><input type="radio" name="p1" class="q0 prix110" checked> 0</label>
+        <label><input type="radio" name="p1" class="q1 prix110"> 1</label>
+        <label><input type="radio" name="p1" class="q2 prix110"> 2</label>
+        <label><input type="radio" name="p1" class="q3 prix110"> 3</label>
+      </div>
+    </div>
+
+    <div class="produit">
+      <img class="photo" src="air.jpeg" alt="Air Force 1">
+      <div class="info">
+        <h3>Air Force 1</h3>
+        <p class="prix">100$</p>
+      </div>
+      <div class="quantite">
+        <label><input type="radio" name="p2" class="q0 prix100" checked> 0</label>
+        <label><input type="radio" name="p2" class="q1 prix100"> 1</label>
+        <label><input type="radio" name="p2" class="q2 prix100"> 2</label>
+        <label><input type="radio" name="p2" class="q3 prix100"> 3</label>
+      </div>
+    </div>
+
+    <div class="resume">
+      <p>Articles : <span class="nombre"></span></p>
+      <p class="grand">Total : <span class="total"></span></p>
+      <input type="reset" class="bouton" value="Vider le panier">
+      <input type="button" class="bouton plein" value="Commander">
+    </div>
+  </form>
+
+  <div class="pied">Follow us : Instagram, Facebook, YouTube</div>
+</body>
+</html>
+

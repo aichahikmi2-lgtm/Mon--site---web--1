@@ -1,0 +1,343 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box
+       }
+
+body{
+    background: black
+}
+.navbar{
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(0, 0, 0);
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    padding: 10px;
+   
+    
+
+}
+.menu{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+.menu a{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    text-align: start;
+    align-items: flex-start;
+    background-image: url(bb.jpeg);
+    background-position: center;
+    background-size: cover;
+    height: 90vh;
+    color: white;
+
+
+}
+.container p{
+    padding-left: 30px;
+}
+.badge{
+    background: red;
+    color: white;
+    border-radius: 15px;
+    padding: 5px;
+    margin-left: 30px;
+    margin-top: 10px;
+}
+h1{
+    padding-left: 30px;
+    font-size: 120px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    color: red;
+}
+.btn{
+    text-decoration: none;
+    background-color: red;
+    color: white;
+    margin-left: 50px;
+    padding: 10px;
+    border-radius: 15px;
+    box-shadow: 5px 5px 5px grey;
+}
+.lien{
+    text-decoration: none;
+    border:2px solid white;
+    border-radius: 15px;
+    margin-left: 50px;
+    padding: 10px;
+    color: white;
+box-shadow: 5px 5px 5px grey;
+}
+.card{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    padding: 20px;
+}
+.cartes{
+    position: relative;
+    flex: 1;
+    min-width: 0;
+    border-radius: 15px;
+    background-color: azure;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.badges{
+    position: absolute;
+    top: 8px;
+    right: 5px;
+    background: red;
+    border-radius: 10px;
+    padding: 7px;
+    color: white;
+}
+.cartes img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    display: block;
+
+}
+.btnbb{
+    position: absolute;
+     bottom: 8px ;
+     right: 8px;
+    text-decoration: none;
+     background: red;
+     padding: 5px;
+     color: black;
+     border-radius: 10px;
+}
+.new{
+
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    background: rgb(35, 33, 33);
+    padding: 15px;
+    border-radius: 15px;
+    margin: 20px;
+
+
+}
+button{
+    background: red;
+    padding: 8px;
+    border-radius: 10px;
+}
+.emojie{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px ;
+    background: red;
+    border-radius: 100px;
+    box-shadow: 5px 5px 5px red;
+}
+footer{
+    text-align: center;
+    background-color: black;
+    padding: 15px;
+    color: white;
+}
+.sub{
+    text-decoration: none;
+    background-color: rgb(158, 12, 12);
+    border-radius: 5px;
+    padding: 2px;
+    color: white;
+}
+h2{
+    text-align: center;
+    color: white;
+}
+@keyframes anim{
+    from{
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+.container h1{
+    animation: anim 1s ease forwards;
+}
+.container p{
+    animation: anim 1s ease 0.5 forwards;
+}
+@keyframes zoom{
+    from{
+        transform: scale(1);
+    }
+    to{
+        transform: scale(1.1);
+    }
+}
+.btn{
+    animation: zoom 1s ease-in-out infinite alternate;
+}
+@keyframes gras{
+    from{
+        opacity: 0;
+        transform: translateY(0px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(30px);
+    }
+}
+.card{
+    animation: gras 1s ease forwards;
+}
+
+.card:nth-child(2) {
+    animation-delay: 0.3s;
+}
+
+.card:nth-child(3) {
+    animation-delay: 0.6s;
+}
+
+
+.card {
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+h2{
+    padding: 8px;
+    font-family: 'Courier New', Courier, monospace;
+}
+header img{
+    width: 40px;
+    height: auto;
+}
+
+@media screen and (max-width: 992px) {
+
+    h1 {
+        font-size: 80px;
+    }
+
+    .card {
+        flex-wrap: wrap;
+    }
+
+    .cartes {
+        flex: 1 1 45%;
+    }
+
+    .container {
+        height: 75vh;
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .menu {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .container {
+        height: 65vh;
+        background-position: center;
+        background-size: cover;
+    }
+
+    h1 {
+        font-size: 50px;
+        padding-left: 15px;
+    }
+
+    .container p {
+        padding-left: 15px;
+        font-size: 14px;
+    }
+
+    .badge {
+        margin-left: 15px;
+    }
+
+    .btn, .lien {
+        margin-left: 15px;
+        padding: 8px;
+        font-size: 13px;
+    }
+
+    .card {
+        flex-direction: column;
+        gap: 20px;
+        padding: 15px;
+    }
+
+    .cartes {
+        width: 100%;
+    }
+
+    .cartes img {
+        height: 220px;
+    }
+
+    .new {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    h1 {
+        font-size: 38px;
+    }
+
+    .menu {
+        gap: 8px;
+        font-size: 13px;
+    }
+
+    .container {
+        height: 55vh;
+    }
+
+    .cartes img {
+        height: 180px;
+    }
+
+    .emojie {
+        bottom: 10px;
+        right: 10px;
+    }
+
+    footer {
+        font-size: 12px;
+    }
+}

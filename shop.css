@@ -1,0 +1,266 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box
+       }
+
+
+header{
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(0, 0, 0);
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    padding: 10px;
+      }
+.container p{
+    font-size: 15px;
+    padding-left: 30px;
+}
+      .menu{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+.menu a{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    text-align: start;
+    background-image: url(lolo.jpeg);
+    background-position: center;
+    background-size: cover;
+    height: 50vh;
+    color: white;
+
+
+}
+h1{
+    padding-left: 20px;
+    font-size: 100px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    color: white;
+}
+header img{
+    width: 40px;
+    height: auto;
+}
+.card{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    padding: 20px;
+}
+.cartes{
+    position: relative;
+    flex: 1;
+    border-radius: 15px;
+    box-shadow: 5px 5px 5px red;
+    background-color: azure;
+    font-family: Arial, Helvetica, sans-serif;
+       }
+ .cartes img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    display: block;
+
+}
+.deuxiem{ display: flex;
+    flex-direction: row;
+    gap: 15px;
+    padding: 20px;
+
+}
+.btn{
+        position: absolute;
+     bottom: 8px ;
+     right: 8px;
+    text-decoration: none;
+     background-color: red;
+     padding: 5px;
+     color: black;
+     border-radius: 10px;
+}
+.button{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+
+}
+.button a{
+   text-decoration: none;
+   color: white;
+   border: 2px solid white;
+   padding: 3px;
+   border-radius: 10px;
+    
+}
+body{
+    background: black;
+}
+footer{
+    text-align: center;
+    background-color: black;
+    padding: 15px;
+    color: white;
+}
+ 
+span{
+     position: absolute;
+    top: 8px;
+    right: 8px;
+    background: red;
+    border-radius: 10px;
+    padding: 7px;
+    color: white;
+}
+@keyframes anim{
+    from{
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(50px);
+    }
+}
+.container h1{
+    animation: anim 1s ease forwards;
+}
+.container p{
+    animation: anim 1s ease 0.5 forwards;
+}
+@keyframes zoom{
+    from{
+        transform: scale(1);
+    }
+    to{
+        transform: scale(1.1);
+    }
+}
+.btn{
+    animation: zoom 1s ease-in-out infinite alternate;
+}
+
+
+@media screen and (max-width: 992px) {
+
+    h1 {
+        font-size: 75px;
+    }
+
+    .card, .deuxiem {
+        flex-wrap: wrap;
+    }
+
+    .cartes {
+        flex: 1 1 45%;
+    }
+
+    .container {
+        height: 45vh;
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .menu {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .container {
+        height: 40vh;
+        background-position: center;
+    }
+
+    h1 {
+        font-size: 50px;
+        padding-left: 15px;
+    }
+
+    .container p {
+        font-size: 14px;
+        padding-left: 15px;
+    }
+
+    .card, .deuxiem {
+        flex-direction: column;
+        padding: 15px;
+        gap: 20px;
+    }
+
+    .cartes {
+        width: 100%;
+    }
+
+    .cartes img {
+        height: 220px;
+    }
+
+    .button {
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+    }
+
+}
+
+@media screen and (max-width: 480px) {
+
+    h1 {
+        font-size: 35px;
+    }
+
+    header img {
+        width: 30px;
+    }
+
+    .menu {
+        gap: 8px;
+        font-size: 13px;
+    }
+
+    .container {
+        height: 35vh;
+    }
+
+    .container p {
+        font-size: 12px;
+    }
+
+    .cartes img {
+        height: 180px;
+    }
+
+    .button a {
+        font-size: 12px;
+    }
+
+    footer {
+        font-size: 12px;
+    }
+
+}
